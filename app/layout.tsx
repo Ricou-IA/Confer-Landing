@@ -3,6 +3,7 @@ import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { StructuredData } from "@/components/structured-data";
 import { Watermark } from "@/components/watermark";
+import { MesureGa4 } from "@/components/mesure-ga4";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -77,6 +78,8 @@ export default function RootLayout({
         <StructuredData />
         <Watermark />
         {children}
+        {/* Google Analytics 4 (G-39QP2ZVF1C), chargé après l'hydratation, sans bannière. */}
+        <MesureGa4 />
       </body>
     </html>
   );
